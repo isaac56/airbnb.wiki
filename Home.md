@@ -6,3 +6,6 @@
   3. open api사용해서 위치 기반 서비스로 업그레이드
 
 - 우리는 kakao api 사용하기로 탕탕탕!
+
+## Database 스키마
+![](https://github.com/isaac56/airbnb/blob/dev/BE/Docs/database/schema.png)
