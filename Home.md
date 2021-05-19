@@ -7,5 +7,8 @@
 
 - 우리는 kakao api 사용하기로 탕탕탕!
 
+## mock-api 문서입니다.
+<https://documenter.getpostman.com/view/1562550/TzRYe5S6>
+
 ## Database 스키마
 ![](https://github.com/isaac56/airbnb/blob/dev/BE/Docs/database/schema.png)
