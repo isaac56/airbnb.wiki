@@ -7,6 +7,9 @@
 
 - 우리는 kakao api 사용하기로 탕탕탕!
 
+## 기본기능 완성한 실제 api 문서입니다.(월요일 배포 예정)
+<https://documenter.getpostman.com/view/1562550/TzXzCcEF>
+
 ## mock-api 문서입니다.
 <https://documenter.getpostman.com/view/1562550/TzRYe5S6>
 
