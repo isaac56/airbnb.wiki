@@ -7,11 +7,8 @@
 
 - 우리는 kakao api 사용하기로 탕탕탕!
 
-## 기본기능 완성한 실제 api 문서입니다.(월요일 배포 예정)
+## 기본기능 완성한 실제 api 문서입니다.(배포 완료, 서버주소: http://3.35.85.246:8080)
 <https://documenter.getpostman.com/view/1562550/TzXzCcEF>
-
-## mock-api 문서입니다.
-<https://documenter.getpostman.com/view/1562550/TzRYe5S6>
 
 ## Database 스키마
 ![](https://github.com/isaac56/airbnb/blob/dev/BE/Docs/database/schema.png)
